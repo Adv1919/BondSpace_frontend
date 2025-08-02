@@ -1,0 +1,115 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /**
+   * Feminine and Classy Color Palette
+   * Soft roses, warm purples, and elegant neutrals with gold accents
+   */
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 340 15% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 340 15% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 340 15% 15%;
+
+    --primary: 332 45% 55%;
+    --primary-foreground: 0 0% 98%;
+
+    --secondary: 320 20% 95%;
+    --secondary-foreground: 340 15% 15%;
+
+    --muted: 320 15% 96%;
+    --muted-foreground: 340 10% 45%;
+
+    --accent: 45 85% 75%;
+    --accent-foreground: 340 15% 15%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 320 15% 90%;
+    --input: 320 15% 92%;
+    --ring: 332 45% 55%;
+
+    --radius: 0.75rem;
+
+    /* Feminine brand colors */
+    --rose-primary: 332 45% 55%;
+    --rose-secondary: 340 35% 65%;
+    --lavender: 280 30% 75%;
+    --blush: 15 50% 88%;
+    --gold: 45 85% 75%;
+    --sage: 150 15% 75%;
+
+    --sidebar-background: 320 20% 98%;
+    --sidebar-foreground: 340 15% 20%;
+    --sidebar-primary: 332 45% 55%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 320 20% 95%;
+    --sidebar-accent-foreground: 340 15% 15%;
+    --sidebar-border: 320 15% 90%;
+    --sidebar-ring: 332 45% 55%;
+  }
+
+  .dark {
+    --background: 340 25% 6%;
+    --foreground: 320 20% 95%;
+
+    --card: 340 20% 9%;
+    --card-foreground: 320 20% 95%;
+
+    --popover: 340 20% 9%;
+    --popover-foreground: 320 20% 95%;
+
+    --primary: 332 55% 75%;
+    --primary-foreground: 340 25% 6%;
+
+    --secondary: 340 20% 12%;
+    --secondary-foreground: 320 20% 90%;
+
+    --muted: 340 20% 10%;
+    --muted-foreground: 320 15% 70%;
+
+    --accent: 45 85% 70%;
+    --accent-foreground: 340 25% 6%;
+
+    --destructive: 0 80% 70%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 340 20% 20%;
+    --input: 340 20% 12%;
+    --ring: 332 55% 75%;
+
+    /* Dark mode feminine colors - brighter and more vibrant */
+    --rose-primary: 332 55% 75%;
+    --rose-secondary: 340 45% 80%;
+    --lavender: 280 40% 82%;
+    --blush: 15 45% 82%;
+    --gold: 45 85% 72%;
+    --sage: 150 25% 82%;
+
+    --sidebar-background: 340 20% 9%;
+    --sidebar-foreground: 320 20% 95%;
+    --sidebar-primary: 332 55% 75%;
+    --sidebar-primary-foreground: 340 25% 6%;
+    --sidebar-accent: 340 20% 12%;
+    --sidebar-accent-foreground: 320 20% 90%;
+    --sidebar-border: 340 20% 20%;
+    --sidebar-ring: 332 55% 75%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
